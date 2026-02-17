@@ -2,3 +2,10 @@
 .Rhistory
 .RData
 .Ruserdata
+Backup*/
+_archive/
+*.sql
+ui_old.R
+.Rhistory
+.RData*
+.Renviron
