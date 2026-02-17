@@ -1,0 +1,13 @@
+name: shiny
+title:
+username: 6421qr-peddars-pigs
+account: 6421qr-peddars-pigs
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15727040
+bundleId: 11593944
+url: https://6421qr-peddars-pigs.shinyapps.io/shiny/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: .RDataTmp|.RDataTmp1|.RDataTmp2|_archive/report2.Rmd.251105a|_archive/report2.Rmd.flawed|_archive/server.R.flawed|Backup 260217
