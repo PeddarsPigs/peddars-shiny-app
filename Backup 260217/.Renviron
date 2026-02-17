@@ -1,0 +1,8 @@
+DB_HOST=ppshiny.cnemsmk4g3sd.eu-west-1.rds.amazonaws.com
+DB_NAME=test_01
+DB_USER=ppadmin
+DB_PASS=lMEAHwmyNJ0H6i7bIUNK
+RSTUDIO_PANDOC="C:/Program Files/Pandoc"
+CURL_SSL_BACKEND=schannel
+CURL_CA_BUNDLE=
+
